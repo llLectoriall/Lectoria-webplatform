@@ -1,0 +1,48 @@
+/* Tokens de diseño de Lectoria, tomados del prototipo en Figma. */
+:root {
+  /* Marca */
+  --color-sky-500: #38bdf8;
+  --color-sky-600: #0ea5e9;
+  --color-sky-700: #0369a1;
+  --color-sky-900: #0c4a6e;
+  --color-sky-100: #e0f2fe;
+  --color-sky-50: #f0f9ff;
+  --color-sun-500: #f59e0b;
+  --color-sun-700: #b45309;
+  --color-sun-100: #fef3c7;
+  --color-berry-500: #f472b6;
+  --color-berry-100: #fce7f3;
+  --color-grape-500: #8b5cf6;
+  --color-grape-100: #ede9fe;
+  --color-leaf-500: #34be9c;
+  --color-leaf-100: #d1fae5;
+
+  /* Superficies y texto */
+  --color-bg: #faf8ff;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f2f3ff;
+  --color-ink: #191a27;
+  --color-ink-soft: #48515d;
+  --color-border: #e4ecf3;
+
+  /* Tipografía */
+  --font-family: 'Lexend', system-ui, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 2rem;
+  --font-size-2xl: 3rem;
+
+  /* Espaciado y forma */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+  --radius-sm: 0.75rem;
+  --radius-md: 1.25rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 8px 24px rgb(25 26 39 / 0.08);
+  --max-width: 1120px;
+}
